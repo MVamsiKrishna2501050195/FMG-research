@@ -1,0 +1,31 @@
+{
+  "algorithm": "FARS streaming multi-mask selective recovery",
+  "input_files": {
+    "Adult Income": "D:\\Adult_Income_rows.csv",
+    "COMPAS": "D:\\COMPAS_rows.csv",
+    "Taiwan Credit": "D:\\Taiwan_Credit_rows.csv"
+  },
+  "calibration_seeds": [
+    1,
+    7,
+    55,
+    123,
+    456
+  ],
+  "evaluation_seeds": [
+    13,
+    21,
+    37,
+    42,
+    99
+  ],
+  "mask_count": 50,
+  "methods": [
+    "median_imputation",
+    "masked_autoencoder"
+  ],
+  "accuracy_tolerance": 0.02,
+  "memory_strategy": "stream one dataset-model-seed-mask group at a time",
+  "status": "complete",
+  "warning": "Two candidate methods only; this is not a broad superiority claim."
+}

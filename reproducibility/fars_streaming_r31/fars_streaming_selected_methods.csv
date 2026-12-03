@@ -1,0 +1,7 @@
+dataset,model,accuracy_only,recall_priority,fmg_priority,constrained_recall
+Adult Income,MLP,masked_autoencoder,masked_autoencoder,masked_autoencoder,masked_autoencoder
+Adult Income,RF,masked_autoencoder,masked_autoencoder,masked_autoencoder,masked_autoencoder
+COMPAS,MLP,masked_autoencoder,masked_autoencoder,masked_autoencoder,masked_autoencoder
+COMPAS,RF,median_imputation,masked_autoencoder,masked_autoencoder,masked_autoencoder
+Taiwan Credit,MLP,masked_autoencoder,masked_autoencoder,masked_autoencoder,masked_autoencoder
+Taiwan Credit,RF,masked_autoencoder,masked_autoencoder,masked_autoencoder,masked_autoencoder
