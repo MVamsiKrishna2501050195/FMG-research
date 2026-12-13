@@ -1,0 +1,11 @@
+feature,type,imputed value,mean g0,share g0 below imputed,share g0 above imputed,mean g1,share g1 below imputed,share g1 above imputed,share g0 = imputed,pos rate g0 at imputed,pos rate g0 overall,share g1 = imputed,pos rate g1 at imputed,pos rate g1 overall
+AGEP,numeric,43.0,42.9,0.4952,0.4858,43.06,0.498,0.4828,,,,,,
+COW,categorical,1,,,,,,,0.599,0.2694,0.3033,0.6805,0.4338,0.4543
+SCHL,categorical,21,,,,,,,0.2365,0.4253,0.3033,0.2141,0.6598,0.4543
+MAR,categorical,1,,,,,,,0.5288,0.3637,0.3033,0.5747,0.602,0.4543
+OCCP,categorical,440,,,,,,,0.02062,0.5887,0.3033,0.03605,0.7275,0.4543
+POBP,categorical,53,,,,,,,0.1594,0.3104,0.3033,0.153,0.4494,0.4543
+RELP,categorical,0,,,,,,,0.4934,0.3786,0.3033,0.5048,0.5873,0.4543
+WKHP,numeric,40.0,35.73,0.3938,0.1855,40.64,0.2218,0.3387,,,,,,
+RAC1P,categorical,1,,,,,,,0.7693,0.3193,0.3033,0.7787,0.4848,0.4543
+STATE,categorical,GA,,,,,,,0.3367,0.277,0.3033,0.3328,0.4284,0.4543

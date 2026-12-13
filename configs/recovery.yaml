@@ -1,0 +1,14 @@
+# Recovery comparison + FARS (T4). MLP excluded (retraining cost; see README).
+outdir: results/recovery
+datasets: [Adult, COMPAS, German, Taiwan, ACSIncome]
+dataset_kwargs: {ACSIncome: {state: OR, year: "2018"}}
+max_rows: 4000   # reduced from 8000 (recovery refits 3-4 pipelines per model)
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+models: [LR, RF, HGB, XGB, LGB]
+mechanisms: [MCAR, MAR, MNAR]
+rates: [0.4]
+cal_draws: 2
+test_draws: 3
+thr_eps: 0.01
+fars_eps: [0.005, 0.01, 0.02]
+quick: {seeds: [0], outdir: results/recovery_quick, datasets: [COMPAS, German]}

@@ -1,0 +1,42 @@
+{
+  "Adult": {
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/adult/adult.data",
+    "sha256": "5b00264637dbfec36bdeaab5676b0b309ff9eb788d63554ca0a249491c86603d",
+    "raw_rows": 32561,
+    "rows": 30162,
+    "positive": ">50K",
+    "g0": "female",
+    "subsampled_from": 30162
+  },
+  "COMPAS": {
+    "url": "https://raw.githubusercontent.com/propublica/compas-analysis/master/compas-scores-two-years.csv",
+    "sha256": "c451db85908b2f7fef1d83203bedf6b71ecda0d5af468d82ae62178f91d0cc7d",
+    "rows": 5278,
+    "positive": "is_recid=1",
+    "g0": "African-American",
+    "note": "label=is_recid as in original repo"
+  },
+  "German": {
+    "url": "https://www.openml.org/data/download/31/dataset_31_credit-g.arff",
+    "sha256": "768be84ef749110d5fcac109a6541f2df190e8c6987e1dc432c0a4f29d0642f5",
+    "rows": 1000,
+    "positive": "class=good",
+    "g0": "female (personal_status female*)"
+  },
+  "Taiwan": {
+    "url": "https://archive.ics.uci.edu/static/public/350/default+of+credit+card+clients.zip",
+    "sha256": "56c885f84457f6680f8438f02bfcdac9579323d8a94465ee5f26e32baa727602",
+    "rows": 30000,
+    "positive": "default=1",
+    "g0": "female",
+    "subsampled_from": 30000
+  },
+  "ACSIncome-OR": {
+    "url": "folktables ACS 2018 1-Year person OR",
+    "sha256": "f015a36e303be25814a9eaeb1eb5150df767f72f4a809cbae596543030e1e39b",
+    "rows": 21919,
+    "positive": "PINCP>50000",
+    "g0": "female",
+    "subsampled_from": 21919
+  }
+}

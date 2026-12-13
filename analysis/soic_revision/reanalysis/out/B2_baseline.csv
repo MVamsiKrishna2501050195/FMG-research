@@ -1,0 +1,6 @@
+dataset,g0,positive label,positive is,n_test,clean_acc_mean,clean_acc_sd,base_rate_mean,base_rate_sd,base_rate_g0_mean,base_rate_g0_sd,base_rate_g1_mean,base_rate_g1_sd,share_g0_mean,share_g0_sd,clean_rec_g0_mean,clean_rec_g0_sd,clean_rec_g1_mean,clean_rec_g1_sd,clean_fpr_g0_mean,clean_fpr_g0_sd,clean_fpr_g1_mean,clean_fpr_g1_sd,threshold
+German,female,good credit (class = good),favourable,200,0.7449,0.0257,0.7000,0.0000,0.6452,0.0000,0.7246,0.0000,0.3100,0.0000,0.8921,0.0515,0.8957,0.0262,0.5811,0.0467,0.6180,0.0648,0.5000
+COMPAS,African-American,rearrested (is_recid = 1; not two_year_recid),adverse,1056,0.6646,0.0134,0.5013,0.0005,0.5581,0.0008,0.4157,0.0000,0.6013,0.0000,0.7155,0.0189,0.4984,0.0373,0.3847,0.0206,0.2341,0.0250,0.5000
+Taiwan,female,default next month (default = 1),adverse,6000,0.8181,0.0039,0.2212,0.0000,0.2076,0.0000,0.2418,0.0000,0.6037,0.0000,0.3557,0.0155,0.3645,0.0208,0.0467,0.0041,0.0597,0.0065,0.5000
+Adult,female,income > 50K,favourable,9045,0.8601,0.0032,0.2479,0.0000,0.1136,0.0000,0.3125,0.0000,0.3249,0.0000,0.5823,0.0240,0.6457,0.0124,0.0230,0.0027,0.0929,0.0039,0.5000
+ACSIncome-3S,female,"income PINCP > 50,000",favourable,9000,0.8045,0.0017,0.3824,0.0001,0.3032,0.0001,0.4544,0.0001,0.4761,0.0000,0.7022,0.0150,0.7338,0.0059,0.1309,0.0034,0.1598,0.0063,0.5000

@@ -1,0 +1,5 @@
+scenario,true_dR_g0,detector fire rate,MAE est,MAE mnar,MAE AC,MAE ATC,MAE DoC,bias plain,mnar-plain diff,mnar-plain p,mnar-plain seeds neg,DoC-mnar diff,DoC-mnar p,DoC-mnar seeds neg,AC-plain diff,AC-plain p,AC-plain seeds neg,ATC-plain diff,ATC-plain p,ATC-plain seeds neg,DoC-plain diff,DoC-plain p,DoC-plain seeds neg,mnar-plain holm_p,DoC-mnar holm_p,AC-plain holm_p,ATC-plain holm_p,DoC-plain holm_p
+censor,0.2211,1,0.164,0.04895,0.07625,0.1695,0.04004,-0.164,-0.1151,6.887e-07,10,-0.008916,0.2593,7,-0.08778,0.0004462,10,0.00542,0.9031,4,-0.124,4.4e-06,10,1.309e-05,1,0.006694,1,7.921e-05
+ushape,0.0826,1,0.04442,0.03153,0.07195,0.06105,0.03531,-0.04387,-0.0129,0.1666,8,0.003784,0.6898,6,0.02753,0.02995,1,0.01663,0.526,3,-0.009112,0.2341,9,1,1,0.3294,1,1
+latent,0.071,0,0.03626,0.03626,0.07308,0.05049,0.03538,-0.03482,0,,0,-0.0008832,0.9226,6,0.03682,0.009148,0,0.01423,0.4484,4,-0.0008832,0.9226,6,,1,0.1189,1,1
+covshift,0.1069,1,0.06954,0.1347,0.137,0.1167,0.1029,-0.06954,0.06514,7.132e-06,0,-0.03173,0.02674,9,0.06751,0.0001854,0,0.04713,0.07636,0,0.0334,0.007324,0,0.0001213,0.3208,0.002967,0.7636,0.1025

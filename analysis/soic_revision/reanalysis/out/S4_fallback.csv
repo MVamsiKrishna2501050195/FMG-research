@@ -1,0 +1,9 @@
+dataset,scenario,flag rate,MAE v1 (fallback),MAE flag-only,v1 - flag-only,p,seeds v1 better,holm_p
+German,covshift,0.95,0.06856,0.05483,0.01373,0.4693,3,0.9386
+German,covshift_mnar,0.9667,0.07063,0.06597,0.004669,0.5481,2,0.9386
+Taiwan,covshift,1,0.07377,0.01658,0.05719,0.02442,0,0.09767
+Taiwan,covshift_mnar,1,0.08,0.01964,0.06036,0.06448,0,0.1934
+Adult,covshift,1,0.02446,0.02446,0,,0,
+Adult,covshift_mnar,1,0.07197,0.1374,-0.0654,0.01131,10,0.05654
+ACSIncome-3S,covshift,1,0.01316,0.01316,0,,0,
+ACSIncome-3S,covshift_mnar,1,0.02838,0.02838,0,,0,

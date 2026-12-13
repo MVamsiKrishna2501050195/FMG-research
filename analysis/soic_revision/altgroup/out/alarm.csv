@@ -1,0 +1,9 @@
+dataset,definition,draws with dR_g0 >= 0.05,share abs(dA) < 0.05,share dA < 0.05
+COMPAS,alt,717,0.711,0.711
+COMPAS,main,829,0.745,0.745
+Adult,alt,994,0.717,0.717
+Adult,main,691,0.580,0.580
+Taiwan,alt,1218,1.000,1.000
+Taiwan,main,1173,1.000,1.000
+ACSIncome-3S,alt,0,,
+ACSIncome-3S,main,0,,

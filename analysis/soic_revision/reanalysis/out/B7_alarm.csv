@@ -1,0 +1,6 @@
+dataset,draws,true drops (dR_g0>=0.05),alarms (dA>=0.05),true alarms,precision,recall,max dA
+German,4800,385,584,129,0.2209,0.3351,0.1250
+COMPAS,4800,2522,693,677,0.9769,0.2684,0.1136
+Taiwan,4800,3468,0,0,,0.0000,0.0277
+Adult,4800,2124,1083,760,0.7018,0.3578,0.1041
+ACSIncome-3S,4800,0,2208,0,0.0000,,0.1093

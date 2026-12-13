@@ -1,0 +1,9 @@
+dataset,definition,group (g0),audit units,seeds,models,n_test,g0 positives in test (min-max)
+COMPAS,alt,sex: male,20,10,LGB+LR,1056,451-451
+COMPAS,main,race: African-American,20,10,LGB+LR,1056,354-355
+Adult,alt,race: non-White,20,10,LGB+LR,9045,200-200
+Adult,main,sex: female,20,10,LGB+LR,9045,334-334
+Taiwan,alt,marital status: married,20,10,LGB+LR,6000,641-642
+Taiwan,main,sex: female,20,10,LGB+LR,6000,752-752
+ACSIncome-3S,alt,race (RAC1P): Black,20,10,LGB+LR,9000,215-216
+ACSIncome-3S,main,sex: female,20,10,LGB+LR,9000,1299-1300

@@ -1,0 +1,8 @@
+# Controlled LightGBM encoding test (T6)
+dataset: Adult
+max_rows: 8000
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+mechanisms: [MCAR, MAR, MNAR]
+rates: [0.2, 0.4]
+draws: 3
+out: results/lgb_encoding/lgb_encoding.csv

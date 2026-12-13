@@ -1,0 +1,5 @@
+dataset,overall,seeds_zero,worst,detector overall
+ACSIncome-3S,0.083,8,0.667,0.089
+Adult,0.006,9,0.056,0.033
+German,0.072,8,0.694,0.022
+Taiwan,0.128,6,0.667,0.044

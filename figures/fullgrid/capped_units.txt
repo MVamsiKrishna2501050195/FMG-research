@@ -1,0 +1,20 @@
+audit (fig1, fig2): ACSIncome-3S typeaware HGB seed 1
+recovery (fig3): ACSIncome-3S typeaware LGB seed 5
+recovery (fig3): ACSIncome-3S typeaware LGB seed 7
+recovery (fig3): ACSIncome-3S typeaware LR seed 3
+recovery (fig3): ACSIncome-3S typeaware LR seed 6
+recovery (fig3): ACSIncome-3S typeaware LR seed 8
+recovery (fig3): ACSIncome-3S typeaware LR seed 9
+recovery (fig3): ACSIncome-3S typeaware MLP seed 0
+recovery (fig3): ACSIncome-3S typeaware MLP seed 1
+recovery (fig3): ACSIncome-3S typeaware MLP seed 2
+recovery (fig3): ACSIncome-3S typeaware MLP seed 3
+recovery (fig3): ACSIncome-3S typeaware MLP seed 4
+recovery (fig3): ACSIncome-3S typeaware MLP seed 5
+recovery (fig3): ACSIncome-3S typeaware MLP seed 6
+recovery (fig3): ACSIncome-3S typeaware MLP seed 7
+recovery (fig3): ACSIncome-3S typeaware MLP seed 8
+recovery (fig3): ACSIncome-3S typeaware MLP seed 9
+recovery (fig3): ACSIncome-3S typeaware XGB seed 4
+
+excluding capped units moves: fig3 points by at most dA 0.0010, dR(g0) 0.0024; fig1 FMG ticks by at most 0.0005

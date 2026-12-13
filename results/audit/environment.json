@@ -1,0 +1,62 @@
+{
+  "python": "3.11.2",
+  "platform": "Linux-6.1.158+-x86_64-with-glibc2.36",
+  "cpus": 2,
+  "config": {
+    "outdir": "results/audit",
+    "datasets": [
+      "Adult",
+      "COMPAS",
+      "German",
+      "Taiwan",
+      "ACSIncome"
+    ],
+    "dataset_kwargs": {
+      "ACSIncome": {
+        "state": "OR",
+        "year": "2018"
+      }
+    },
+    "max_rows": 8000,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "models": [
+      "LR",
+      "RF",
+      "HGB",
+      "XGB",
+      "LGB",
+      "MLP"
+    ],
+    "arms": [
+      "typeaware",
+      "legacy"
+    ],
+    "mechanisms": [
+      "MCAR",
+      "MAR",
+      "MNAR",
+      "BLOCK"
+    ],
+    "rates": [
+      0.2,
+      0.4
+    ],
+    "draws": 3,
+    "block_k": 3,
+    "estimator": true,
+    "quick": {
+      "seeds": [
+        0,
+        1
+      ],
+      "outdir": "results/audit_quick",
+      "draws": 2
+    }
+  }
+}

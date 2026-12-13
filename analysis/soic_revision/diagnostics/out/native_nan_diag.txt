@@ -1,0 +1,93 @@
+Adult seed0 MCAR 0.2 draw0; train rows 27133 (NaN cells in training matrix: 0); eval test rows 5000, masked rows 4650, single-cell rows 1012
+Row equality (masked rows):
+                       0       1       2
+model                HGB     LGB     XGB
+n_masked_rows       4650    4650    4650
+eq_exact_zero     0.0572     1.0     0.0
+eq_1e-9_zero      0.0572     1.0     0.0
+eq_exact_median   0.4237  0.0447  0.0359
+eq_1e-9_median    0.4237  0.0447  0.0359
+eq_exact_min      0.0572     1.0     0.0
+eq_1e-9_min       0.0572     1.0     0.0
+eq_exact_max      0.0634  0.0032     1.0
+eq_1e-9_max       0.0634  0.0032     1.0
+eq_exact_neg_inf  0.0572     1.0     0.0
+eq_1e-9_neg_inf   0.0572     1.0     0.0
+eq_exact_pos_inf  0.0634  0.0032     1.0
+eq_1e-9_pos_inf   0.0634  0.0032     1.0
+eq_exact_clean    0.2495  0.0716  0.0363
+
+Single-cell by column (|diff|<1e-9):
+model         column type  n_rows  eq_1e-9_zero  eq_1e-9_median  eq_1e-9_min  eq_1e-9_max  eq_1e-9_neg_inf  eq_1e-9_pos_inf
+  HGB         fnlwgt  num      93         0.000           0.269        0.000        0.000            0.000            0.000
+  HGB  education-num  num      94         0.000           0.330        0.000        0.000            0.000            0.000
+  HGB   capital-gain  num      72         1.000           1.000        1.000        0.000            1.000            0.000
+  HGB   capital-loss  num      86         1.000           1.000        1.000        0.000            1.000            0.000
+  HGB hours-per-week  num      93         0.000           0.935        0.000        0.000            0.000            0.000
+  HGB      workclass  cat      83         0.000           1.000        0.000        0.000            0.000            0.000
+  HGB      education  cat      94         0.543           1.000        0.543        0.798            0.543            0.798
+  HGB marital-status  cat      71         0.000           0.423        0.000        0.000            0.000            0.000
+  HGB     occupation  cat      84         0.000           0.000        0.000        0.000            0.000            0.000
+  HGB   relationship  cat      84         0.000           0.440        0.000        0.000            0.000            0.000
+  HGB           race  cat      88         0.000           1.000        0.000        1.000            0.000            1.000
+  HGB native-country  cat      70         0.171           0.986        0.171        0.986            0.171            0.986
+  LGB         fnlwgt  num      93         1.000           0.000        1.000        0.000            1.000            0.000
+  LGB  education-num  num      94         1.000           0.000        1.000        0.000            1.000            0.000
+  LGB   capital-gain  num      72         1.000           1.000        1.000        0.000            1.000            0.000
+  LGB   capital-loss  num      86         1.000           1.000        1.000        0.000            1.000            0.000
+  LGB hours-per-week  num      93         1.000           0.000        1.000        0.000            1.000            0.000
+  LGB      workclass  cat      83         1.000           0.000        1.000        0.000            1.000            0.000
+  LGB      education  cat      94         1.000           0.202        1.000        0.160            1.000            0.160
+  LGB marital-status  cat      71         1.000           0.000        1.000        0.000            1.000            0.000
+  LGB     occupation  cat      84         1.000           0.000        1.000        0.000            1.000            0.000
+  LGB   relationship  cat      84         1.000           0.000        1.000        0.000            1.000            0.000
+  LGB           race  cat      88         1.000           0.000        1.000        0.000            1.000            0.000
+  LGB native-country  cat      70         1.000           0.000        1.000        0.000            1.000            0.000
+  XGB         fnlwgt  num      93         0.000           0.000        0.000        1.000            0.000            1.000
+  XGB  education-num  num      94         0.000           0.000        0.000        1.000            0.000            1.000
+  XGB   capital-gain  num      72         0.000           0.000        0.000        1.000            0.000            1.000
+  XGB   capital-loss  num      86         0.000           0.000        0.000        1.000            0.000            1.000
+  XGB hours-per-week  num      93         0.000           0.000        0.000        1.000            0.000            1.000
+  XGB      workclass  cat      83         0.000           0.000        0.000        1.000            0.000            1.000
+  XGB      education  cat      94         0.000           0.309        0.000        1.000            0.000            1.000
+  XGB marital-status  cat      71         0.000           0.000        0.000        1.000            0.000            1.000
+  XGB     occupation  cat      84         0.000           0.000        0.000        1.000            0.000            1.000
+  XGB   relationship  cat      84         0.000           0.000        0.000        1.000            0.000            1.000
+  XGB           race  cat      88         0.000           1.000        0.000        1.000            0.000            1.000
+  XGB native-country  cat      70         0.000           0.486        0.000        1.000            0.000            1.000
+
+Group rates:
+model group        rows    n  pos_rate_clean  pos_rate_nan  d_pos_rate_nan_minus_clean  d_mean_prob  pos_rate_median_sub
+  HGB    g0    all_rows 1625          0.0806        0.0671                     -0.0135       0.0003               0.0658
+  HGB    g0 masked_rows 1506          0.0830        0.0684                     -0.0146       0.0004               0.0671
+  HGB    g1    all_rows 3375          0.2625        0.2110                     -0.0516      -0.0298               0.1997
+  HGB    g1 masked_rows 3144          0.2602        0.2048                     -0.0553      -0.0320               0.1927
+  LGB    g0    all_rows 1625          0.0812        0.0591                     -0.0222      -0.0187               0.0622
+  LGB    g0 masked_rows 1506          0.0830        0.0591                     -0.0239      -0.0202               0.0624
+  LGB    g1    all_rows 3375          0.2673        0.1905                     -0.0767      -0.0713               0.2095
+  LGB    g1 masked_rows 3144          0.2649        0.1826                     -0.0824      -0.0765               0.2029
+  XGB    g0    all_rows 1625          0.0800        0.3274                      0.2474       0.2356               0.0652
+  XGB    g0 masked_rows 1506          0.0837        0.3506                      0.2669       0.2542               0.0677
+  XGB    g1    all_rows 3375          0.2729        0.4889                      0.2160       0.1874               0.2068
+  XGB    g1 masked_rows 3144          0.2694        0.5013                      0.2319       0.2012               0.1985
+
+Tree routing:
+{
+ "HGB": {
+  "n_splits": 2220,
+  "frac_missing_go_to_left": 0.6009009009009009,
+  "frac_missing_to_larger_child": 0.9977477477477478
+ },
+ "LGB": {
+  "missing_type": {
+   "None": 3000
+  },
+  "default_left": {
+   "True": 3000
+  }
+ },
+ "XGB": {
+  "n_splits": 3483,
+  "frac_missing_eq_yes(left)": 0.0
+ }
+}

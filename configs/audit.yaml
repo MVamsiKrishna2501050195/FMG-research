@@ -1,0 +1,14 @@
+# Main FMG audit (T1, T2, T3, T5, T7). Seed is the replication unit.
+outdir: results/audit
+datasets: [Adult, COMPAS, German, Taiwan, ACSIncome]
+dataset_kwargs: {ACSIncome: {state: OR, year: "2018"}}
+max_rows: 8000          # stratified (label x group) cap per dataset for compute budget
+seeds: [0, 1, 2, 3, 4]   # reduced from 0-9 for the 60-min sandbox budget
+models: [LR, RF, HGB, XGB, LGB, MLP]
+arms: [typeaware, legacy]
+mechanisms: [MCAR, MAR, MNAR, BLOCK]
+rates: [0.2, 0.4]
+draws: 3                # reduced from 5 for compute budget; averaged within seed
+block_k: 3
+estimator: true
+quick: {seeds: [0, 1], outdir: results/audit_quick, draws: 2}
